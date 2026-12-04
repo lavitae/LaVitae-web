@@ -47,19 +47,17 @@ export default function AboutPage() {
                 <Container className='max-w-4xl'>
                     <div className='space-y-16'>
                         {SECTIONS.map((section) => (
-                            <div key={section.number} className='grid gap-4 sm:grid-cols-[auto_1fr] sm:gap-10'>
-                                <div className='flex items-start gap-4 sm:block'>
-                                    <span className='text-3xl font-semibold text-gold-500/70'>{section.number}</span>
-                                </div>
+                            <div key={section.title} className='grid gap-4 sm:grid-cols-[1fr_2fr] sm:gap-10'>
                                 <div>
                                     <h2 className='text-2xl font-semibold text-brand-700'>{section.title}</h2>
-                                    <div className='mt-4 space-y-4'>
-                                        {section.paragraphs.map((paragraph, i) => (
-                                            <p key={i} className='text-[15px] leading-relaxed text-muted'>
-                                                {paragraph}
-                                            </p>
-                                        ))}
-                                    </div>
+                                </div>
+
+                                <div className='space-y-4'>
+                                    {section.paragraphs.map((paragraph, i) => (
+                                        <p key={i} className='text-[15px] leading-relaxed text-muted'>
+                                            {paragraph}
+                                        </p>
+                                    ))}
                                 </div>
                             </div>
                         ))}
