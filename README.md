@@ -4,13 +4,6 @@ A static marketing site for La Vitae Feeds Private Limited, built with Next.js
 (App Router) and Tailwind CSS. No backend or database — every page is
 prerendered at build time.
 
-## Requirements
-
-- Node.js 24.x (pinned in `.nvmrc` and enforced by `package.json`)
-- npm 10 or newer
-
-Vercel deployments use Node.js 24.x through the `engines.node` setting in `package.json`.
-
 ## Getting Started
 
 ```bash
