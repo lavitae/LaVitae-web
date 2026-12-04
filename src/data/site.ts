@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "La Vitae Feeds",
+  name: "La Vitae",
   legalName: "La Vitae Feeds Private Limited",
   tagline: "Sustainable Biofuels & Animal-Feed Raw Materials",
   description:
@@ -16,9 +16,9 @@ export const NAV_LINKS = [
 
 // TODO: confirm the email/phone, and replace gstin with the real registered number when ready to publish it.
 export const CONTACT = {
-  email: "info@lavitaefeeds.com",
-  phone: "+91 00000 00000",
-  gstin: "22AAAAA0000A1Z5",
+  email: "info@lavitae.in",
+  phone: "+91 94938 84004",
+  gstin: "37AAHCC869E1ZA",
 };
 
 export const OFFICES = [
