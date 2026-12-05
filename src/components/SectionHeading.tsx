@@ -12,15 +12,15 @@ export default function SectionHeading({
   return (
     <div className={align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
       {eyebrow && (
-        <p className="text-sm font-semibold uppercase tracking-wider text-gold-600">
+        <p className="text-xs font-extrabold tracking-[0.18em] text-gold-600 uppercase">
           {eyebrow}
         </p>
       )}
-      <h2 className="mt-2 text-3xl font-semibold tracking-tight text-brand-700 sm:text-4xl">
+      <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-brand-700 sm:text-4xl lg:text-[44px]">
         {title}
       </h2>
       {description && (
-        <p className="mt-4 text-base leading-relaxed text-muted">{description}</p>
+        <p className="mt-4 text-[15px] leading-[1.9] text-muted">{description}</p>
       )}
     </div>
   );

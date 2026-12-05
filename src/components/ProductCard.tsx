@@ -55,7 +55,7 @@ export default function ProductCard({ product }: { product: Product }) {
         )}
       </div>
 
-      <div className="flex flex-1 flex-col p-7">
+      <div className="flex flex-1 flex-col p-6 sm:p-7">
         <h3 className="text-xl font-semibold text-brand-700">{product.name}</h3>
         <p className="mt-3 text-[15px] leading-relaxed text-muted">{product.description}</p>
         <div className="mt-5 flex flex-wrap gap-2 border-t border-brand-50 pt-5">
