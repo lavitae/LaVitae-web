@@ -4,14 +4,14 @@ export const SITE = {
   tagline: "Sustainable Biofuels & Animal-Feed Raw Materials",
   description:
     "La Vitae Feeds Private Limited sources, processes and supplies sustainable biofuels and animal-feed raw materials, connecting producers, processors and end users across domestic and international markets.",
+  url: "https://www.lavitae.in",
 };
 
 export const NAV_LINKS = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/products", label: "Products" },
-  { href: "/leadership", label: "Leadership" },
-  { href: "/contact", label: "Contact" },
+  { href: "#about", label: "About Us" },
+  { href: "#products", label: "Our Products" },
+  { href: "#leadership", label: "Leadership" },
+  { href: "#approach", label: "Our Approach" },
 ];
 
 // TODO: confirm the email/phone, and replace gstin with the real registered number when ready to publish it.
